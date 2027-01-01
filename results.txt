@@ -1,0 +1,9 @@
+DNA SEQUENCE ANALYSIS
+---------------------
+File: sample.fasta2
+Total length: 3405
+A: 818
+T: 954
+G: 811
+C: 822
+GC content: 47.96%
